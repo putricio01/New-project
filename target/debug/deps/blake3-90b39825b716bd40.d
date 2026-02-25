@@ -1,0 +1,13 @@
+/Users/pato.wav/Documents/New project/target/debug/deps/blake3-90b39825b716bd40.d: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/lib.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/guts.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/hazmat.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/platform.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/ffi_neon.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/portable.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/traits.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/io.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/join.rs
+
+/Users/pato.wav/Documents/New project/target/debug/deps/libblake3-90b39825b716bd40.rmeta: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/lib.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/guts.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/hazmat.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/platform.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/ffi_neon.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/portable.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/traits.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/io.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/join.rs
+
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/lib.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/guts.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/hazmat.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/platform.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/ffi_neon.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/portable.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/traits.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/io.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/blake3-1.8.3/src/join.rs:

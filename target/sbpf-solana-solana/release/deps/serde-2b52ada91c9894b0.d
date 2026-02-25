@@ -1,0 +1,14 @@
+/Users/pato.wav/Documents/New project/target/sbpf-solana-solana/release/deps/serde-2b52ada91c9894b0.d: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/pato.wav/Documents/New\ project/target/sbpf-solana-solana/release/build/serde-97b60c2bf7dae42e/out/private.rs
+
+/Users/pato.wav/Documents/New project/target/sbpf-solana-solana/release/deps/libserde-2b52ada91c9894b0.rlib: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/pato.wav/Documents/New\ project/target/sbpf-solana-solana/release/build/serde-97b60c2bf7dae42e/out/private.rs
+
+/Users/pato.wav/Documents/New project/target/sbpf-solana-solana/release/deps/libserde-2b52ada91c9894b0.rmeta: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/pato.wav/Documents/New\ project/target/sbpf-solana-solana/release/build/serde-97b60c2bf7dae42e/out/private.rs
+
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/pato.wav/Documents/New\ project/target/sbpf-solana-solana/release/build/serde-97b60c2bf7dae42e/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/pato.wav/Documents/New project/target/sbpf-solana-solana/release/build/serde-97b60c2bf7dae42e/out

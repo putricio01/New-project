@@ -1,0 +1,5 @@
+/Users/pato.wav/Documents/New project/target/debug/build/syn-c3cb01fe49c62daa/build_script_build-c3cb01fe49c62daa.d: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs
+
+/Users/pato.wav/Documents/New project/target/debug/build/syn-c3cb01fe49c62daa/build_script_build-c3cb01fe49c62daa: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs
+
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs:

@@ -1,0 +1,5 @@
+/Users/pato.wav/Documents/New project/target/debug/deps/subtle-3f9fd24c8e17256d.d: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/subtle-2.6.1/src/lib.rs
+
+/Users/pato.wav/Documents/New project/target/debug/deps/libsubtle-3f9fd24c8e17256d.rmeta: /Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/subtle-2.6.1/src/lib.rs
+
+/Users/pato.wav/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/subtle-2.6.1/src/lib.rs:
